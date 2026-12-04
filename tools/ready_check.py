@@ -98,7 +98,8 @@ def check(url):
     code, t = fetch(url)
     if code in (404, 410):
         return "closed", f"page HTTP {code}"
-    if code == 200 and CLOSED_TEXT.search(t[:200000]):
+    visible = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", t[:400000])
+    if code == 200 and CLOSED_TEXT.search(visible):
         return "closed", "page says the job is closed"
     if code == 200:
         return "open", "page loads (no closed notice)"
@@ -134,13 +135,16 @@ JUNIOR = re.compile(r"junior|jr\b|graduate|fresh|entry|associate|trainee|intern"
 
 
 def score(v):
-    loc, notes, role = v.get("location") or "", (v.get("notes") or "") + " " + (v.get("howTo") or "")[:600], v.get("role") or ""
+    loc, verdict, role = v.get("location") or "", (v.get("notes") or "").strip(), v.get("role") or ""
     s = 4 if EGYPT.search(loc) else 3 if GULF.search(loc) or REMOTE.search(loc) else 0
-    s += 3 if re.search(r"\bApply\b(?! \(abroad| \(backup)", notes) and not re.search(r"Backup", notes[:200]) else 1
-    s -= 1 if re.search(r"abroad|work permit|right to work|visa", notes, re.I) else 0
-    s += 2 if JUNIOR.search(role) else 0
-    s -= 1 if re.search(r"intern", role, re.I) else 0
-    s -= 2 if re.search(r"stretch|3\+ years|long shot", notes, re.I) else 0
+    if re.match(r"(?i)apply\b(?!\s*\((abroad|backup|stretch))", verdict):
+        s += 3
+    elif re.match(r"(?i)apply\s*\((abroad|stretch)", verdict):
+        s += 1
+    intern = re.search(r"(?i)intern|trainee", role)
+    s += -2 if intern else 2 if JUNIOR.search(role) else 0
+    s -= 2 if re.search(r"(?i)stretch|3\+ years|long shot", verdict) else 0
+    s -= 1 if re.search(r"(?i)abroad|work permit|right to work|visa", verdict) else 0
     created = (v.get("createdAt") or "")[:10]
     try:
         age = (dt.date.today() - dt.date.fromisoformat(created)).days
