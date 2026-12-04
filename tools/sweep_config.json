@@ -127,7 +127,7 @@
   "generic_title": "\\b(python|backend|back-end|front-end|frontend|full[- ]?stack|data|analytics|bi developer|bi analyst|business intelligence|software|developer|devops|sre|qa|test automation|automation|cloud|platform|it support|technical support|(system|systems|network|security|support|solutions?|database|infrastructure|embedded|firmware|robotics|site reliability|integration|application) engineer|programmer)\\b",
   "ai_title": "\\b(ai|a\\.i\\.|ml|llm|genai|nlp|machine learning|data scien\\w*|generative|agentic|agents?|mlops|llmops|deep learning|prompt|applied scientist|research (engineer|scientist)|computer vision)\\b",
   "bad_urls": "naukri\\.|hirist\\.|instahyre\\.|keka\\.com|foundit\\.|shine\\.com|timesjobs|whatjobs|glassdoor|iimjobs|wellfound\\.com/l/india",
-  "bad_role": "\\b(physician|nurse|drivers?|wordpress|accountant|designer|content reviewer|annotation|video creator|financial|finance|supply chain|cash flow|copywriter|procurement|butler|service desk|call cent(er|re)|customer (service|success|support)|recruit\\w*|legal|marketing|sales|hr|human resources|knowledge analyst|research analyst|business analyst|growth|operator|front desk|receptionist|hotel|teacher|lecturer)\\b",
+  "bad_role": "\\b(account executive|budgeting|compliance operations|asset management|physician|nurse|drivers?|wordpress|accountant|designer|content reviewer|annotation|video creator|financial|finance|supply chain|cash flow|copywriter|procurement|butler|service desk|call cent(er|re)|customer (service|success|support)|recruit\\w*|legal|marketing|sales|hr|human resources|knowledge analyst|research analyst|business analyst|growth|operator|front desk|receptionist|hotel|teacher|lecturer)\\b",
   "non_english_title": "[Ѐ-ӿ֐-ۿ฀-๿぀-ヿ㐀-鿿가-힯]|\\b(développeur|ingénieur|ingenieur|ingeniør|ingenjör|entwickler|sviluppatore|desarrollador|programista|inżynier|stage|stagiaire|alternance|\\(h/f\\)|\\(m/w/d\\)|\\(w/m/d\\)|\\(m/f/d\\)|\\(f/h\\))",
   "core_title": "\\b(ai|a\\.i\\.|ml|llm|genai|nlp|machine learning|data scien\\w*|generative|agentic|ai agents?|llm agents?|mlops|llmops|deep learning|prompt|applied scientist|research (engineer|scientist)|computer vision)\\b",
   "require_junior_for_generic": true,
@@ -138,5 +138,202 @@
     60
   ],
   "max_per_company": 3,
-  "wrong_stack": "\\b(java|\\.net|c#|php|laravel|ruby|rails|golang|go developer|rust|scala|kotlin|swift|ios|android|flutter|react|angular|vue|node\\.?js|javascript|typescript|salesforce|sap|abap|servicenow|oracle|dynamics|power ?bi|tableau|unity|unreal|embedded|firmware|fpga|verilog|c\\+\\+|mainframe|cobol|sharepoint|wordpress|shopify|magento|qa|tester|test automation|manual test)\\b"
+  "wrong_stack": "\\b(java|\\.net|c#|php|laravel|ruby|rails|golang|go developer|rust|scala|kotlin|swift|ios|android|flutter|react|angular|vue|node\\.?js|javascript|typescript|salesforce|sap|abap|servicenow|oracle|dynamics|power ?bi|tableau|unity|unreal|embedded|firmware|fpga|verilog|c\\+\\+|mainframe|cobol|sharepoint|wordpress|shopify|magento|qa|tester|test automation|manual test)\\b",
+  "company_boards": [
+    {
+      "type": "greenhouse",
+      "board": "careem",
+      "name": "Careem"
+    },
+    {
+      "type": "greenhouse",
+      "board": "tamara",
+      "name": "Tamara"
+    },
+    {
+      "type": "greenhouse",
+      "board": "scaleai",
+      "name": "Scale AI"
+    },
+    {
+      "type": "greenhouse",
+      "board": "turing",
+      "name": "Turing"
+    },
+    {
+      "type": "greenhouse",
+      "board": "canonical",
+      "name": "Canonical"
+    },
+    {
+      "type": "greenhouse",
+      "board": "gitlab",
+      "name": "GitLab"
+    },
+    {
+      "type": "greenhouse",
+      "board": "datadog",
+      "name": "Datadog"
+    },
+    {
+      "type": "greenhouse",
+      "board": "anthropic",
+      "name": "Anthropic"
+    },
+    {
+      "type": "greenhouse",
+      "board": "databricks",
+      "name": "Databricks"
+    },
+    {
+      "type": "greenhouse",
+      "board": "grafanalabs",
+      "name": "Grafana Labs"
+    },
+    {
+      "type": "greenhouse",
+      "board": "twilio",
+      "name": "Twilio"
+    },
+    {
+      "type": "greenhouse",
+      "board": "stripe",
+      "name": "Stripe"
+    },
+    {
+      "type": "lever",
+      "company": "provectus",
+      "name": "Provectus"
+    },
+    {
+      "type": "lever",
+      "company": "binance",
+      "name": "Binance"
+    },
+    {
+      "type": "ashby",
+      "org": "cohere",
+      "name": "Cohere"
+    },
+    {
+      "type": "ashby",
+      "org": "resonance",
+      "name": "Resonance"
+    },
+    {
+      "type": "ashby",
+      "org": "elevenlabs",
+      "name": "ElevenLabs"
+    },
+    {
+      "type": "ashby",
+      "org": "poolside",
+      "name": "Poolside"
+    },
+    {
+      "type": "ashby",
+      "org": "langchain",
+      "name": "LangChain"
+    },
+    {
+      "type": "ashby",
+      "org": "synthesia",
+      "name": "Synthesia"
+    },
+    {
+      "type": "ashby",
+      "org": "ramp",
+      "name": "Ramp"
+    },
+    {
+      "type": "ashby",
+      "org": "perplexity",
+      "name": "Perplexity"
+    },
+    {
+      "type": "workable",
+      "account": "arabicai",
+      "name": "Arabic.AI (Tarjama&)"
+    },
+    {
+      "type": "workable",
+      "account": "lamdax",
+      "name": "Lamdax"
+    },
+    {
+      "type": "workable",
+      "account": "foodics",
+      "name": "Foodics"
+    },
+    {
+      "type": "workable",
+      "account": "orascom-development",
+      "name": "Orascom Development"
+    },
+    {
+      "type": "workday",
+      "host": "pwc.wd3.myworkdayjobs.com",
+      "tenant": "pwc",
+      "site": "Global_Experienced_Careers",
+      "name": "PwC Middle East — ETIC",
+      "searches": [
+        "ETIC AI",
+        "ETIC Data",
+        "ETIC Machine Learning",
+        "ETIC Graduate",
+        "ETIC Associate"
+      ]
+    },
+    {
+      "type": "workday",
+      "host": "valeo.wd3.myworkdayjobs.com",
+      "tenant": "valeo",
+      "site": "valeo_jobs",
+      "name": "Valeo",
+      "searches": [
+        "Cairo"
+      ]
+    },
+    {
+      "type": "workday",
+      "host": "mastercard.wd1.myworkdayjobs.com",
+      "tenant": "mastercard",
+      "site": "CorporateCareers",
+      "name": "Mastercard",
+      "searches": [
+        "Cairo",
+        "Dubai"
+      ]
+    },
+    {
+      "type": "oracle",
+      "host": "fa-ewrh-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_1",
+      "name": "Raya Holding"
+    },
+    {
+      "type": "oracle",
+      "host": "fa-euqk-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_1",
+      "name": "Network International"
+    },
+    {
+      "type": "jobs2web",
+      "base": "https://careers.capgemini.com",
+      "name": "Capgemini",
+      "location": "Egypt"
+    },
+    {
+      "type": "jobs2web",
+      "base": "https://opportunities.vodafone.com",
+      "name": "Vodafone / VOIS",
+      "location": "Egypt"
+    }
+  ],
+  "sources": [
+    "freehire",
+    "linkedin",
+    "remote boards",
+    "company boards"
+  ]
 }

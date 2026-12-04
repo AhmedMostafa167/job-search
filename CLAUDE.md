@@ -38,7 +38,9 @@ A missed opening costs him more than a slow search. Be exhaustive and say what w
   - LinkedIn guest search: no `--jobage`, pages 1–5 per query.
   - The careers portals of the big Egyptian AI employers listed in `referrals/egypt-targets.md`: CIB (Taleo), PwC ETIC and Valeo (Workday), Orange (iCIMS), Vodafone, Raya (Oracle), Henkel (Cornerstone) and Capgemini.
 - **Keep combined-level titles.** "AI Engineer / AI Senior Engineer" has a junior level, so don't filter it out for containing "Senior".
-- **Wuzzuf, GulfTalent and Bayt block automated reads.** Say so and ask him to paste posts or forward alerts. Don't try to get around the blocks.
+- **Wuzzuf, GulfTalent and Bayt block automated reads.** Don't try to get around the blocks. Read their **email alerts** instead (setup and the Gmail search are in `docs/JOB-ALERTS.md`); otherwise ask him to paste posts.
+- **Company boards:** the daily sweep (`tools/sweep.py`) also reads employers' own job feeds through `tools/company_boards.py` (Greenhouse, Lever, Ashby, Workable, Workday, Oracle HCM, SuccessFactors/jobs2web), configured under `company_boards` in `tools/sweep_config.json`. Check a new board name with `python3 tools/probe_boards.py <type> <name>` before adding it.
+- **Before each batch, clean the Ready list:** export the `Ready to send` rows (`ArtifactData query ... out_dir`), run `python3 tools/ready_check.py check <dir> check.json` then `rank <dir> check.json plan.json`, and write the plan (closed → Withdrawn, open ones re-ranked 1..N) with pinned batches.
 - **Report coverage in the reply:** which sources were searched, how many posts were read, and what was skipped and why.
 
 ## Truthfulness rules (non-negotiable)
