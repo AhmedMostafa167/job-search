@@ -194,7 +194,9 @@ def main():
 
     allj = []
     sources = CFG.get("sources", ["freehire", "linkedin", "remote boards"])
-    for name, fn in (("freehire", freehire), ("linkedin", linkedin), ("remote boards", remote_boards)):
+    from company_boards import company_boards
+    for name, fn in (("freehire", freehire), ("linkedin", linkedin), ("remote boards", remote_boards),
+                     ("company boards", lambda: company_boards(CFG))):
         if name not in sources:
             continue
         got = fn()
